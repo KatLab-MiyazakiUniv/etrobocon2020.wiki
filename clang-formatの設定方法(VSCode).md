@@ -17,7 +17,7 @@ VSCodeで`settings.json`を開き，以下を追加．
 "editor.formatOnType": true
 ```
 
-これで保存時に自動整形してくれるはずです．（<kbd>Command</kbd> + <kbd>s</kbd>で保存）
+これで保存時に自動整形してくれるはずです．（<kbd>Ctrl</kbd> + <kbd>s</kbd> または <kbd>Command</kbd> + <kbd>s</kbd>で保存）
 
 整形しない場合は，VSCodeを再起動してください．
 
